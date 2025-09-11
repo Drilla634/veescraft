@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VeesCraft</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Landing Page -->
+  <section id="landing">
+    <img src="images/logo.jpg" alt="VeesCraft Logo" class="logo">
+    <h1>VEESCRAFT</h1>
+    <p>Handmade with Love 💖</p>
+    <button class="shop-now-btn" onclick="goToShop()">Shop Now</button>
+  </section>
+
+  <!-- Shop Page -->
+  <section id="shop" style="display:none;">
+    <h2>Our Products</h2>
+    <div class="products">
+      <div class="product">
+        <img src="images/IMG2.jpg" alt="Ruffled shorts">
+        <h3>Ruffled Shorts</h3>
+        <p>₦25,000</p>
+        <button onclick="addToCart('Ruffled Shorts', 25000)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="images/IMG3.jpg" alt="2 Set">
+        <h3>2 Set</h3>
+        <p>₦35,000</p>
+        <button onclick="addToCart('2 Set', 35000)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="images/IMG4.jpg" alt="Baby Booties Set">
+        <h3>Baby Booties (Set)</h3>
+        <p>₦30,000</p>
+        <button onclick="addToCart('Baby Booties Set', 30000)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="images/IMG.jpg" alt="Shrug">
+        <h3>Shrug</h3>
+        <p>₦15,000</p>
+        <button onclick="addToCart('Shrug', 15000)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart Section -->
+  <section id="cart">
+    <h2>Your Cart 🛒</h2>
+    <div id="cart-items"></div>
+    <h3 id="cart-total">Total: ₦0</h3>
+    <button onclick="confirmOrder()">Confirm Order ✅</button>
+  </section>
+</body>
+</html>
